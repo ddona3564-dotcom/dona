@@ -108,6 +108,24 @@ export default function Home() {
           </div>
         </section>
 
+        {/* ---------- GIRLS ---------- */}
+        <section id="girls">
+          <div className="container">
+            <Reveal>
+              <span className="eyebrow">הסוכנות של דנה</span>
+              <h2 className="section-title">בחרו את הנערה המועדפת עליכם</h2>
+              <p className="section-intro">
+                סוכנות נערות פרימיום — מבחר מנצח של בנות איכותיות וייחודיות.
+                בחרו את הנערה המועדפת עליכם וצרו קשר ישירות בטלגרם, בדיסקרטיות
+                מלאה. כל הנערות בנות 18+.
+              </p>
+            </Reveal>
+            <Reveal delay={100}>
+              <GirlsGrid />
+            </Reveal>
+          </div>
+        </section>
+
         {/* ---------- ABOUT ---------- */}
         <section id="about">
           <div className="container about-grid">
@@ -229,24 +247,6 @@ export default function Home() {
                 אנו מקפידים על סטנדרטים גבוהים, אמינות ודיסקרטיות, כדי להעניק
                 חוויה אלגנטית שתשאיר אתכם רגועים ומפונקים.
               </p>
-            </Reveal>
-          </div>
-        </section>
-
-        {/* ---------- GIRLS ---------- */}
-        <section id="girls">
-          <div className="container">
-            <Reveal>
-              <span className="eyebrow">הסוכנות של דנה</span>
-              <h2 className="section-title">בחרו את הנערה המועדפת עליכם</h2>
-              <p className="section-intro">
-                סוכנות נערות פרימיום — מבחר מנצח של בנות איכותיות וייחודיות.
-                בחרו את הנערה המועדפת עליכם וצרו קשר ישירות בטלגרם, בדיסקרטיות
-                מלאה. כל הנערות בנות 18+.
-              </p>
-            </Reveal>
-            <Reveal delay={100}>
-              <GirlsGrid />
             </Reveal>
           </div>
         </section>

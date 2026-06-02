@@ -709,6 +709,24 @@ section {
   color: rgba(212, 175, 110, 0.55);
 }
 
+.girl-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.girl-photo:hover .girl-img {
+  transform: scale(1.05);
+}
+
+.lightbox-photo .girl-img {
+  position: relative;
+  border-radius: 16px;
+}
+
 .girl-photo-hint {
   position: absolute;
   bottom: 0;
