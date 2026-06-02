@@ -111,7 +111,7 @@ export default function Home() {
         {/* ---------- GIRLS ---------- */}
         <section id="girls">
           <div className="container">
-            <Reveal>
+            <div>
               <span className="eyebrow">הסוכנות של דנה</span>
               <h2 className="section-title">בחרו את הנערה המועדפת עליכם</h2>
               <p className="section-intro">
@@ -119,10 +119,10 @@ export default function Home() {
                 בחרו את הנערה המועדפת עליכם וצרו קשר ישירות בטלגרם, בדיסקרטיות
                 מלאה. כל הנערות בנות 18+.
               </p>
-            </Reveal>
-            <Reveal delay={100}>
+            </div>
+            <div>
               <GirlsGrid />
-            </Reveal>
+            </div>
           </div>
         </section>
 
