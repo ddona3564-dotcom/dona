@@ -34,7 +34,7 @@ const girls = [
 ];
 
 // קישור וואטסאפ/טלגרם — החליפו במספר / שם משתמש האמיתי
-const TELEGRAM_USER = "your_agency";
+const TELEGRAM_USER = "pinkpussyfit1";
 
 export default function GirlsGrid() {
   const [active, setActive] = useState(null);
